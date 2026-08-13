@@ -1,6 +1,6 @@
 # Hi, I'm Nik 👋
 
-**Data Analyst · Aspiring Data Scientist** — London, UK
+**Aspiring Data Analyst** — London, UK
 
 I build end-to-end machine learning pipelines — from messy raw data to deployed, interpretable tools. MSc Data Analytics graduate from London Metropolitan University (2026), specialising in applied healthcare ML.
 
